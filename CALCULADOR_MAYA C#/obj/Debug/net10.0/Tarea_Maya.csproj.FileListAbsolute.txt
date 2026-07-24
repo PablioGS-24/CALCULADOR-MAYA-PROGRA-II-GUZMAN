@@ -1,0 +1,28 @@
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\TAREASC#\Tarea_Maya\bin\Debug\net10.0\Tarea_Maya.exe
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\TAREASC#\Tarea_Maya\bin\Debug\net10.0\Tarea_Maya.deps.json
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\TAREASC#\Tarea_Maya\bin\Debug\net10.0\Tarea_Maya.runtimeconfig.json
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\TAREASC#\Tarea_Maya\bin\Debug\net10.0\Tarea_Maya.dll
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\TAREASC#\Tarea_Maya\bin\Debug\net10.0\Tarea_Maya.pdb
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\TAREASC#\Tarea_Maya\obj\Debug\net10.0\Tarea_Maya.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\TAREASC#\Tarea_Maya\obj\Debug\net10.0\Tarea_Maya.AssemblyInfoInputs.cache
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\TAREASC#\Tarea_Maya\obj\Debug\net10.0\Tarea_Maya.AssemblyInfo.cs
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\TAREASC#\Tarea_Maya\obj\Debug\net10.0\Tarea_Maya.csproj.CoreCompileInputs.cache
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\TAREASC#\Tarea_Maya\obj\Debug\net10.0\Tarea_Maya.dll
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\TAREASC#\Tarea_Maya\obj\Debug\net10.0\refint\Tarea_Maya.dll
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\TAREASC#\Tarea_Maya\obj\Debug\net10.0\Tarea_Maya.pdb
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\TAREASC#\Tarea_Maya\obj\Debug\net10.0\Tarea_Maya.genruntimeconfig.cache
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\TAREASC#\Tarea_Maya\obj\Debug\net10.0\ref\Tarea_Maya.dll
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\SEMANA 2\CALCULADOR_MAYA C#\bin\Debug\net10.0\Tarea_Maya.exe
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\SEMANA 2\CALCULADOR_MAYA C#\bin\Debug\net10.0\Tarea_Maya.deps.json
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\SEMANA 2\CALCULADOR_MAYA C#\bin\Debug\net10.0\Tarea_Maya.runtimeconfig.json
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\SEMANA 2\CALCULADOR_MAYA C#\bin\Debug\net10.0\Tarea_Maya.dll
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\SEMANA 2\CALCULADOR_MAYA C#\bin\Debug\net10.0\Tarea_Maya.pdb
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\SEMANA 2\CALCULADOR_MAYA C#\obj\Debug\net10.0\Tarea_Maya.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\SEMANA 2\CALCULADOR_MAYA C#\obj\Debug\net10.0\Tarea_Maya.AssemblyInfoInputs.cache
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\SEMANA 2\CALCULADOR_MAYA C#\obj\Debug\net10.0\Tarea_Maya.AssemblyInfo.cs
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\SEMANA 2\CALCULADOR_MAYA C#\obj\Debug\net10.0\Tarea_Maya.csproj.CoreCompileInputs.cache
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\SEMANA 2\CALCULADOR_MAYA C#\obj\Debug\net10.0\Tarea_Maya.dll
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\SEMANA 2\CALCULADOR_MAYA C#\obj\Debug\net10.0\refint\Tarea_Maya.dll
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\SEMANA 2\CALCULADOR_MAYA C#\obj\Debug\net10.0\Tarea_Maya.pdb
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\SEMANA 2\CALCULADOR_MAYA C#\obj\Debug\net10.0\Tarea_Maya.genruntimeconfig.cache
+C:\Users\Pablo Guzmán\OneDrive\Escritorio\UNI\UNI\SEGUNDO AÑO ING. SISTEMAS\SEGUNDO SEMESTRE\PROGRAMACION II\SEMANA 2\CALCULADOR_MAYA C#\obj\Debug\net10.0\ref\Tarea_Maya.dll
